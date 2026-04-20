@@ -65,7 +65,7 @@ export default {
         { label: 'MSSV', value: 'DC22V7N506', icon: 'bi bi-card-text' },
         { label: 'Trường', value: 'ĐH Cần Thơ', icon: 'bi bi-mortarboard-fill' },
         { label: 'Ngành', value: 'Công nghệ Thông tin', icon: 'bi bi-cpu-fill' },
-        { label: 'Email', value: 'duydc22v7n506@vlvh.ctu.edu.vn', icon: 'bi bi-envelope-fill' },
+        { label: 'Email', value: 'duynk0609.it@gmail.com', icon: 'bi bi-envelope-fill' },
         { label: 'GitHub', value: 'DuyDC22V7N506', icon: 'bi bi-github' }
       ]
     }
