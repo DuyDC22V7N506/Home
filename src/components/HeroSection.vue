@@ -41,11 +41,7 @@
 
           <!-- CTA Buttons -->
           <div class="mt-4 d-flex gap-3 justify-content-center flex-wrap">
-            <a href="#contact" class="btn btn-glow" id="cta-contact">
-              <i class="bi bi-send me-2"></i>Liên hệ
-            </a>
-            <a href="#projects" class="btn btn-outline-light rounded-pill px-4" id="cta-projects"
-              style="font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 1px;">
+            <a href="#projects" class="btn btn-glow" id="cta-projects">
               <i class="bi bi-folder2-open me-2"></i>Dự án
             </a>
           </div>

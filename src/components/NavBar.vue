@@ -49,8 +49,7 @@ export default {
         { id: 'home', label: 'Home', icon: 'bi bi-house' },
         { id: 'about', label: 'About', icon: 'bi bi-person' },
         { id: 'skills', label: 'Skills', icon: 'bi bi-code-slash' },
-        { id: 'projects', label: 'Projects', icon: 'bi bi-folder' },
-        { id: 'contact', label: 'Contact', icon: 'bi bi-envelope' }
+        { id: 'projects', label: 'Projects', icon: 'bi bi-folder' }
       ]
     }
   }
